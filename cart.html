@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة المشتريات | Lamsa Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="page-loader">
+    <img src="images/logo.png" alt="Lamsa Store">
+    <p>جاري تجهيز متجركم...</p>
+    <div class="loader-spinner"></div>
+  </div>
+
+<header>
+    <img src="images/logo.png" alt="Lamsa Store">
+    <h1>سلة المشتريات 🛒</h1>
+    <p>راجع طلباتك قبل الإكمال</p>
+</header>
+
+<main>
+    <div class="cart-page">
+
+        <div id="cart-items">
+            السلة فارغة
+        </div>
+
+      <div class="customer-info">
+    <h3>بيانات الزبون</h3>
+
+    <input type="text" id="customer-name"
+    placeholder="اكتب اسمك">
+
+    <input type="tel" id="customer-phone"
+    placeholder="رقم الهاتف">
+      </div>
+
+      <input type="text" id="customer-address" placeholder="اكتب عنوانك بالتفصيل">
+
+      <select id="customer-city" required>
+    <option value="">اختر مدينة التوصيل</option>
+    <option>طرابلس</option>
+    <option>جنزور</option>
+    <option>تاجوراء</option>
+    <option>قصر بن غشير</option>
+    <option>السواني</option>
+    <option>الزاوية</option>
+    <option>صرمان</option>
+    <option>صبراتة</option>
+    <option>العجيلات</option>
+    <option>زوارة</option>
+    <option>الجميل</option>
+    <option>رقدالين</option>
+    <option>زليطن</option>
+    <option>الخمس</option>
+    <option>مصراتة</option>
+    <option>ترهونة</option>
+    <option>مسلاتة</option>
+    <option>بني وليد</option>
+    <option>غريان</option>
+    <option>يفرن</option>
+    <option>جادو</option>
+    <option>نالوت</option>
+    <option>الزنتان</option>
+    <option>الرجبان</option>
+    <option>كاباو</option>
+    <option>غدامس</option>
+    <option>مزدة</option>
+    <option>سرت</option>
+    <option>أبو قرين</option>
+    <option>رأس لانوف</option>
+    <option>البريقة</option>
+    <option>أجدابيا</option>
+    <option>جالو</option>
+    <option>أوجلة</option>
+    <option>إجخرة</option>
+    <option>هون</option>
+    <option>ودان</option>
+    <option>سوكنة</option>
+    <option>زلة</option>
+    <option>بنغازي</option>
+    <option>المرج</option>
+    <option>البيضاء</option>
+    <option>شحات</option>
+    <option>سوسة</option>
+    <option>درنة</option>
+    <option>القبة</option>
+    <option>طبرق</option>
+    <option>أم الرزم</option>
+    <option>الأبيار</option>
+    <option>سلوق</option>
+    <option>قمينس</option>
+    <option>توكرة</option>
+    <option>سبها</option>
+    <option>أوباري</option>
+    <option>غات</option>
+    <option>مرزق</option>
+    <option>القطرون</option>
+    <option>تراغن</option>
+    <option>أم الأرانب</option>
+    <option>براك الشاطئ</option>
+    <option>الشويرف</option>
+    <option>الكفرة</option>
+    <option>الواحات</option>
+      </select>
+
+        <div class="cart-bottom">
+    <p>سعر التوصيل: <span id="shipping-cost">0</span> د.ل</p>
+
+    <h3>إجمالي المنتجات: <span id="total">0</span> د.ل</h3>
+
+    <h3>الإجمالي مع التوصيل: <span id="final-total">0</span> د.ل</h3>
+
+    <div class="cart-bottom">
+
+    <button id="checkout-button" type="button">إكمال الطلب</button>
+
+    <a href="index.html" class="back-products">
+        ← العودة للمنتجات
+    </a>
+
+    </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+  
+<script type="module" src="checkout.js"></script>
+  
+  </body>
+</html>
+
+
+
