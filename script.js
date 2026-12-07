@@ -1327,7 +1327,7 @@ function checkout() {
         Number((total + shipping).toFixed(2)) + " د.ل";
 
     const whatsappURL =
-        "https://wa.me/218935247865?text=" +
+        "https://wa.me/218915258948?text=" +
         encodeURIComponent(message);
 
     window.location.href = whatsappURL;
