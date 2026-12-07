@@ -9,6 +9,15 @@
 </head>
 
 <body>
+  <a href="cart.html" class="cart-floating" title="سلة المشتريات">
+    <svg viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="1.8"
+         stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 3h2l2.5 12h10.8l2-8H6"/>
+        <circle cx="9" cy="19" r="1.5"/>
+        <circle cx="17" cy="19" r="1.5"/>
+    </svg>
+  </a>
 
 <div id="page-loader">
     <img src="images/logo.png" alt="Lamsa Store">
@@ -98,6 +107,8 @@ const PRODUCT_DISCOUNT =
 // ==================================
 
 function isLamsaOfferActive() {
+    return PRODUCT_DISCOUNT > 0;
+
 
     // إذا لم يوجد مؤقت للعرض، نعتمد على نسبة الخصم
     const endTime = Number(
@@ -320,9 +331,7 @@ function addCustomizedProduct() {
         JSON.stringify(cart)
     );
 
-    alert("تمت إضافة المنتج للسلة");
-
-    window.location.href = "cart.html";
+    showCartNotification();
 }
 
 </script>

@@ -47,7 +47,7 @@ category: "دينية"
     type: "frame",
     price: 85,
     image: "images/product1-frame.png",
-    category: "العاب"
+    category: "ألعاب"
 },
 {
     id: 6,
@@ -65,7 +65,7 @@ category: "دينية"
     type: "frame",
     price: 85,
     image: "images/product3-frame.png",
-    category: "العاب"
+    category: "ألعاب"
 },
 {
     id: 8,
@@ -508,6 +508,221 @@ category: "دينية"
     image: "images/product50.webp",
     category: "أطفال"
 },
+        {
+    id: 57,
+    code: "B051",
+    name: "لوحة برواز GTA 6",
+    type: "frame",
+    price: 85,
+    image: "images/product51.webp",
+    category: "ألعاب"
+},
+          {
+    id: 58,
+    code: "B052",
+    name: "لوحة برواز UNCHARTED 4",
+    type: "frame",
+    price: 85,
+    image: "images/product52.webp",
+    category: "ألعاب"
+},
+          {
+    id: 59,
+    code: "B053",
+    name: "لوحة برواز ردد ردمشن",
+    type: "frame",
+    price: 85,
+    image: "images/product53.webp",
+    category: "أطفال"
+},
+          {
+    id: 60,
+    code: "B054",
+    name: "لوحة برواز ردد ردمشن",
+    type: "frame",
+    price: 85,
+    image: "images/product54.webp",
+    category: "ألعاب"
+},
+  {
+    id: 61,
+    code: "B055",
+    name: "لوحة برواز ردد ردمشن",
+    type: "frame",
+    price: 85,
+    image: "images/product55.webp",
+    category: "ألعاب"
+},
+{
+    id: 62,
+    code: "B055",
+    name: "لوحة برواز ردد ردمشن",
+    type: "frame",
+    price: 85,
+    image: "images/product56.webp",
+    category: "ألعاب"
+},
+{
+    id: 63,
+    code: "B057",
+    name: "لوحة برواز ردد ردمشن",
+    type: "frame",
+    price: 85,
+    image: "images/product57.webp",
+    category: "ألعاب"
+},
+  {
+    id: 64,
+    code: "B058",
+    name: "لوحة برواز GTA 6",
+    type: "frame",
+    price: 85,
+    image: "images/product58.webp",
+    category: "ألعاب"
+},
+  {
+    id: 65,
+    code: "B059",
+    name: "لوحة برواز vice city",
+    type: "frame",
+    price: 85,
+    image: "images/product59.webp",
+    category: "ألعاب"
+},{
+    id: 66,
+    code: "B060",
+    name: "لوحة برواز GAME",
+    type: "frame",
+    price: 85,
+    image: "images/product60.webp",
+    category: "ألعاب"
+},{
+    id: 67,
+    code: "B061",
+    name: "لوحة برواز GAME OVER",
+    type: "frame",
+    price: 85,
+    image: "images/product61.webp",
+    category: "ألعاب"
+},{
+    id: 68,
+    code: "B062",
+    name: "لوحة برواز بلايستيشن",
+    type: "frame",
+    price: 85,
+    image: "images/product62.webp",
+    category: "ألعاب"
+},{
+    id: 69,
+    code: "B063",
+    name: "لوحة برواز X O ∆ ",
+    type: "frame",
+    price: 85,
+    image: "images/product63.webp",
+    category: "ألعاب"
+},{
+    id: 70,
+    code: "B064",
+    name: "لوحة برواز R ",
+    type: "frame",
+    price: 85,
+    image: "images/product64.webp",
+    category: "ألعاب"
+},{
+    id: 71,
+    code: "B065",
+    name: "لوحة برواز يد بلايستيشن",
+    type: "frame",
+    price: 85,
+    image: "images/product65.webp",
+    category: "ألعاب"
+},{
+    id: 72,
+    code: "B066",
+    name: "لوحة برواز GAMER",
+    type: "frame",
+    price: 85,
+    image: "images/product66.webp",
+    category: "ألعاب"
+},
+  {
+    id: 73,
+    code: "B067",
+    name: "لوحة برواز GAMER AT WORK",
+    type: "frame",
+    price: 85,
+    image: "images/product67.webp",
+    category: "ألعاب"
+},
+  {
+    id: 74,
+    code: "B068",
+    name: "لوحة برواز God of War",
+    type: "frame",
+    price: 85,
+    image: "images/product68.webp",
+    category: "ألعاب"
+},
+  {
+    id: 75,
+    code: "B069",
+    name: "لوحة برواز God of War",
+    type: "frame",
+    price: 85,
+    image: "images/product69.webp",
+    category: "ألعاب"
+},
+  {
+    id: 76,
+    code: "B070",
+    name: "لوحة برواز Bubbles",
+    type: "frame",
+    price: 85,
+    image: "images/product70.webp",
+    category: "أطفال"
+},
+  {
+    id: 77,
+    code: "B071",
+    name: "لوحة برواز Buttercup",
+    type: "frame",
+    price: 85,
+    image: "images/product71.webp",
+    category: "أطفال"
+},
+  {
+    id: 78,
+    code: "B072",
+    name: "لوحة برواز فتيات القوه في GYM MOD",
+    type: "frame",
+    price: 85,
+    image: "images/product72.webp",
+    category: "أطفال"
+},{
+    id: 79,
+    code: "B073",
+    name: "لوحة برواز فتيات القوه في GYM MOD",
+    type: "frame",
+    price: 85,
+    image: "images/product73.webp",
+    category: "أطفال"
+},{
+    id: 80,
+    code: "B074",
+    name: "لوحة برواز فتيات القوه في GYM MOD",
+    type: "frame",
+    price: 85,
+    image: "images/product74.webp",
+    category: "أطفال"
+},{
+    id: 81,
+    code: "B075",
+    name: "لوحة برواز God of War",
+    type: "frame",
+    price: 85,
+    image: "images/product75.webp",
+    category: "ألعاب"
+},
 ];
 
 // ===================================
@@ -770,7 +985,31 @@ function addToCart(item) {
 
     saveCart(cart);
 
-    alert("تمت إضافة المنتج إلى السلة");
+    showCartNotification();
+}
+
+// إشعار إضافة المنتج للسلة
+let cartNotificationTimer;
+
+function showCartNotification() {
+    let notification = document.getElementById("cart-notification");
+
+    if (!notification) {
+        notification = document.createElement("div");
+        notification.id = "cart-notification";
+        notification.className = "cart-notification";
+        document.body.appendChild(notification);
+    }
+
+    notification.innerHTML = "✓ تمت إضافة المنتج إلى السلة";
+
+    notification.classList.add("show");
+
+    clearTimeout(cartNotificationTimer);
+
+    cartNotificationTimer = setTimeout(() => {
+        notification.classList.remove("show");
+    }, 2500);
 }
 
 // ===================================
@@ -923,45 +1162,46 @@ const shippingPrices = {
     "الكفرة": 35,
     "الواحات": 35
 };
-
+window.shippingPrices = shippingPrices;
 // ===================================
 // 11. حساب الإجمالي والتوصيل
 // ===================================
-
-
-
-
 function updateCartTotals(total) {
-    const city = document.getElementById("customer-city")?.value || "";
 
-    const products = Number(total) || 0;
+    const citySelect = document.getElementById("customer-city");
+    const city = citySelect ? citySelect.value.trim() : "";
+
+    const productsTotal = Number(total) || 0;
+
     const shippingElement = document.getElementById("shipping-cost");
     const totalElement = document.getElementById("total");
     const finalElement = document.getElementById("final-total");
 
     const shippingPrice = shippingPrices[city];
 
-    const unavailable = city && shippingPrice === null;
-    const shipping = city && !unavailable
-        ? Number(shippingPrice) || 0
-        : 0;
+    let shipping = 0;
+
+    if (city && shippingPrice !== undefined && shippingPrice !== null) {
+        shipping = Number(shippingPrice);
+    }
 
     if (shippingElement) {
-        shippingElement.textContent = unavailable ? "يحدد لاحقاً" : shipping;
+        shippingElement.textContent = city
+            ? (shippingPrice == null ? "يحدد لاحقاً" : shipping + " د.ل")
+            : "0";
     }
 
     if (totalElement) {
-        totalElement.textContent = products.toFixed(2);
+        totalElement.textContent = productsTotal.toFixed(2);
     }
 
     if (finalElement) {
-        finalElement.textContent = unavailable
-            ? "يحدد لاحقاً"
-            : (products + shipping).toFixed(2);
+        finalElement.textContent =
+            city && shippingPrice == null
+                ? "يحدد لاحقاً"
+                : (productsTotal + shipping).toFixed(2);
     }
 }
-
-
 
 // ===================================
 // 12. تغيير الكمية
@@ -1169,13 +1409,27 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
-    // تحديث الأسعار عند تغيير مدينة التوصيل
+// تحديث سعر التوصيل والإجمالي في صفحة إكمال الطلب
+
+document.addEventListener("DOMContentLoaded", function () {
+
     const citySelect = document.getElementById("customer-city");
 
-    if (citySelect) {
-        citySelect.addEventListener("change", function () {
-            displayCart();
-        });
+    function refreshCheckoutTotals() {
+
+        const cart = getCart();
+
+        const productsTotal = cart.reduce(function (sum, item) {
+            return sum + (Number(item.price) * Number(item.quantity));
+        }, 0);
+
+        updateCartTotals(productsTotal);
     }
 
+    if (citySelect) {
+        citySelect.addEventListener("change", refreshCheckoutTotals);
+    }
 
+    refreshCheckoutTotals();
+
+});

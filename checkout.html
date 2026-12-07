@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>إكمال الطلب | لمسه ستور</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .customer-info button[onclick="checkout()"] {
+            display: block !important;
+            width: 100% !important;
+            min-height: 52px;
+            margin: 18px 0 10px;
+            padding: 14px 18px;
+            background: #123c2e !important;
+            color: #f5f0e6 !important;
+            border: 2px solid #dfc58c !important;
+            border-radius: 11px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            visibility: visible !important;
+            opacity: 1 !important;
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+
+</head>
+
+<body>
+<a href="index.html" class="home-floating" title="الصفحة الرئيسية">
+    <svg viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="1.8"
+         stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 10.5L12 3l9 7.5"/>
+        <path d="M5.5 9.5V21h13V9.5"/>
+        <path d="M9.5 21v-7h5v7"/>
+    </svg>
+</a>
+<header>
+    <img src="images/logo.png" alt="لمسه ستور">
+    <h1>إكمال الطلب</h1>
+    <p>يرجى إدخال بيانات التوصيل</p>
+</header>
+
+<main>
+
+    <div class="customer-info">
+
+        <h3>بيانات الزبون</h3>
+
+        <!-- ملخص الطلب -->
+        <div class="checkout-summary">
+
+            <h3>ملخص الطلب</h3>
+
+            <p>
+                إجمالي المنتجات:
+                <span id="total">0.00</span> د.ل
+            </p>
+
+            <p>
+                سعر التوصيل:
+                <span id="shipping-cost">0</span> د.ل
+            </p>
+
+            <h3>
+                الإجمالي مع التوصيل:
+                <span id="final-total">0.00</span> د.ل
+            </h3>
+
+        </div>
+
+        <!-- بيانات الزبون -->
+        <input
+            type="text"
+            id="customer-name"
+            placeholder="اكتب اسمك"
+        >
+
+        <input
+            type="tel"
+            id="customer-phone"
+            placeholder="رقم الهاتف"
+        >
+
+        <input
+            type="text"
+            id="customer-address"
+            placeholder="اكتب عنوانك بالتفصيل"
+        >
+
+        <!-- مدينة التوصيل -->
+        <select id="customer-city" required>
+
+            <option value="">اختر مدينة التوصيل</option>
+
+            <option value="طرابلس">طرابلس</option>
+            <option value="جنزور">جنزور</option>
+            <option value="تاجوراء">تاجوراء</option>
+            <option value="قصر بن غشير">قصر بن غشير</option>
+            <option value="السواني">السواني</option>
+            <option value="الزاوية">الزاوية</option>
+            <option value="صرمان">صرمان</option>
+            <option value="صبراتة">صبراتة</option>
+            <option value="العجيلات">العجيلات</option>
+            <option value="زوارة">زوارة</option>
+            <option value="الجميل">الجميل</option>
+            <option value="رقدالين">رقدالين</option>
+            <option value="زليطن">زليطن</option>
+            <option value="الخمس">الخمس</option>
+            <option value="مصراتة">مصراتة</option>
+            <option value="ترهونة">ترهونة</option>
+            <option value="مسلاتة">مسلاتة</option>
+            <option value="بني وليد">بني وليد</option>
+            <option value="غريان">غريان</option>
+            <option value="يفرن">يفرن</option>
+            <option value="جادو">جادو</option>
+            <option value="نالوت">نالوت</option>
+            <option value="الزنتان">الزنتان</option>
+            <option value="الرجبان">الرجبان</option>
+            <option value="كاباو">كاباو</option>
+            <option value="غدامس">غدامس</option>
+            <option value="مزدة">مزدة</option>
+            <option value="سرت">سرت</option>
+            <option value="أبو قرين">أبو قرين</option>
+            <option value="رأس لانوف">رأس لانوف</option>
+            <option value="البريقة">البريقة</option>
+            <option value="أجدابيا">أجدابيا</option>
+            <option value="جالو">جالو</option>
+            <option value="أوجلة">أوجلة</option>
+            <option value="إجخرة">إجخرة</option>
+            <option value="هون">هون</option>
+            <option value="ودان">ودان</option>
+            <option value="سوكنة">سوكنة</option>
+            <option value="زلة">زلة</option>
+            <option value="بنغازي">بنغازي</option>
+            <option value="المرج">المرج</option>
+            <option value="البيضاء">البيضاء</option>
+            <option value="شحات">شحات</option>
+            <option value="سوسة">سوسة</option>
+            <option value="درنة">درنة</option>
+            <option value="القبة">القبة</option>
+            <option value="طبرق">طبرق</option>
+            <option value="أم الرزم">أم الرزم</option>
+            <option value="الأبيار">الأبيار</option>
+            <option value="سلوق">سلوق</option>
+            <option value="قمينس">قمينس</option>
+            <option value="توكرة">توكرة</option>
+            <option value="سبها">سبها</option>
+            <option value="أوباري">أوباري</option>
+            <option value="غات">غات</option>
+            <option value="مرزق">مرزق</option>
+            <option value="القطرون">القطرون</option>
+            <option value="تراغن">تراغن</option>
+            <option value="أم الأرانب">أم الأرانب</option>
+            <option value="براك الشاطئ">براك الشاطئ</option>
+            <option value="الشويرف">الشويرف</option>
+            <option value="الكفرة">الكفرة</option>
+            <option value="الواحات">الواحات</option>
+
+        </select>
+
+        <button type="button" onclick="checkout()">
+            إكمال الطلب عبر واتساب
+        </button>
+
+        <a href="cart.html" class="back-products">
+            العودة إلى السلة
+        </a>
+
+    </div>
+
+</main>
+
+<!-- استدعاء ملف الجافاسكربت الأساسي -->
+<script src="script.js"></script>
+
+</body>
+</html>
