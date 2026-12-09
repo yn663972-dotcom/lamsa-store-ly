@@ -2272,3 +2272,203 @@ body:has(.cart-page) {
     text-align: center;
     margin-bottom: 25px;
 }
+
+/* ===== تصميم ملخص الطلب والعربون ===== */
+
+.checkout-summary {
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 25px 22px;
+    background: #ffffff;
+    border: 1px solid #dfc58c;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(18, 60, 46, 0.08);
+    color: #123c2e;
+    box-sizing: border-box;
+}
+
+.checkout-summary h3:first-child {
+    text-align: center;
+    font-size: 25px;
+    color: #123c2e;
+    margin: 0 0 25px;
+    padding-bottom: 18px;
+    border-bottom: 2px solid #dfc58c;
+}
+
+.checkout-summary p {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 15px 5px;
+    margin: 0;
+    border-bottom: 1px solid #eee9df;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #123c2e;
+}
+
+.checkout-summary p span,
+.checkout-summary p strong {
+    color: #a4874d;
+    font-weight: bold;
+}
+
+.checkout-summary hr {
+    border: none;
+    border-top: 2px solid #dfc58c;
+    margin: 20px 0 10px;
+}
+
+.checkout-summary h3:last-child {
+    background: #123c2e;
+    color: #ffffff;
+    padding: 17px 12px;
+    border-radius: 13px;
+    text-align: center;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.checkout-summary h3:last-child span {
+    color: #dfc58c;
+}
+
+/* تنسيق صفحة بيانات الزبون */
+.customer-info {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #dfc58c;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(18, 60, 46, 0.06);
+    box-sizing: border-box;
+}
+
+.customer-info h3 {
+    color: #123c2e;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.customer-info input,
+.customer-info select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    margin: 8px 0;
+    border: 1px solid #dfc58c;
+    border-radius: 12px;
+    background: #fffdf8;
+    color: #123c2e;
+    font-size: 16px;
+    outline: none;
+}
+
+.customer-info input:focus,
+.customer-info select:focus {
+    border-color: #123c2e;
+    box-shadow: 0 0 0 3px rgba(18, 60, 46, 0.08);
+}
+
+.customer-info button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 12px;
+    background: #123c2e;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.customer-info button:active {
+    background: #a4874d;
+}
+
+@media (max-width: 600px) {
+    .checkout-summary {
+        padding: 18px 14px;
+        border-radius: 17px;
+    }
+
+    .checkout-summary p {
+        font-size: 15px;
+        padding: 13px 2px;
+    }
+
+    .checkout-summary h3:first-child {
+        font-size: 22px;
+    }
+
+    .checkout-summary h3:last-child {
+        font-size: 17px;
+    }
+
+    .customer-info {
+        padding: 16px;
+    }
+}
+
+/* إبراز رقم الإجمالي النهائي */
+#final-total {
+    color: #a4874d !important;
+    font-size: 26px !important;
+    font-weight: 900 !important;
+    display: inline-block;
+    margin: 5px;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* إبراز عنوان الإجمالي النهائي */
+.checkout-summary h3 {
+    color: #123c2e;
+}
+
+
+.deposit-payment {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f5f0e6;
+    border: 1px solid #dfc58c;
+    border-radius: 15px;
+    text-align: center;
+    line-height: 1.9;
+}
+
+.deposit-payment h3 {
+    color: #123c2e;
+    margin-bottom: 12px;
+}
+
+.deposit-payment p {
+    color: #123c2e;
+    font-size: 15px;
+}
+
+.bank-details {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.bank-details strong {
+    display: block;
+    color: #a4874d;
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+.deposit-note {
+    font-weight: bold;
+}

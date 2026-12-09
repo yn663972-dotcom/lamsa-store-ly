@@ -1166,42 +1166,54 @@ window.shippingPrices = shippingPrices;
 // ===================================
 // 11. حساب الإجمالي والتوصيل
 // ===================================
+
 function updateCartTotals(total) {
+    const city = document.getElementById("customer-city")?.value || "";
 
-    const citySelect = document.getElementById("customer-city");
-    const city = citySelect ? citySelect.value.trim() : "";
-
-    const productsTotal = Number(total) || 0;
+    const products = Number(total) || 0;
+    const prices = window.shippingPrices || {};
+    const shippingPrice = prices[city];
 
     const shippingElement = document.getElementById("shipping-cost");
     const totalElement = document.getElementById("total");
     const finalElement = document.getElementById("final-total");
+    const depositElement = document.getElementById("deposit-amount");
+    const remainingElement = document.getElementById("remaining-amount");
 
-    const shippingPrice = shippingPrices[city];
+    const unavailable = city && (
+        shippingPrice === undefined || shippingPrice === null
+    );
 
-    let shipping = 0;
+    const shipping = city && !unavailable
+        ? Number(shippingPrice)
+        : 0;
 
-    if (city && shippingPrice !== undefined && shippingPrice !== null) {
-        shipping = Number(shippingPrice);
-    }
+    const finalTotal = products + shipping;
+    const deposit = Number((products * 0.40).toFixed(2));
+    const remaining = Number((finalTotal - deposit).toFixed(2));
 
-    if (shippingElement) {
-        shippingElement.textContent = city
-            ? (shippingPrice == null ? "يحدد لاحقاً" : shipping + " د.ل")
-            : "0";
-    }
+    if (totalElement)
+        totalElement.textContent = products.toFixed(2);
 
-    if (totalElement) {
-        totalElement.textContent = productsTotal.toFixed(2);
-    }
+    if (shippingElement)
+        shippingElement.textContent = !city
+            ? "اختر المدينة"
+            : unavailable ? "يحدد لاحقاً" : shipping.toFixed(2);
 
-    if (finalElement) {
-        finalElement.textContent =
-            city && shippingPrice == null
-                ? "يحدد لاحقاً"
-                : (productsTotal + shipping).toFixed(2);
-    }
+    if (finalElement)
+        finalElement.textContent = !city
+            ? "اختر المدينة"
+            : unavailable ? "يحدد لاحقاً" : finalTotal.toFixed(2);
+
+    if (depositElement)
+        depositElement.textContent = deposit.toFixed(2);
+
+    if (remainingElement)
+        remainingElement.textContent = !city || unavailable
+            ? "اختر المدينة"
+            : remaining.toFixed(2);
 }
+
 
 // ===================================
 // 12. تغيير الكمية
@@ -1325,6 +1337,13 @@ function checkout() {
 
     message += "\nالإجمالي النهائي: " +
         Number((total + shipping).toFixed(2)) + " د.ل";
+  const deposit = Number((total * 0.40).toFixed(2));
+const remaining = Number(
+    (total + shipping - deposit).toFixed(2)
+);
+
+message += "\n\nالعربون المطلوب (40%): " + deposit + " د.ل";
+message += "\nالمتبقي عند الاستلام: " + remaining + " د.ل";
 
     const whatsappURL =
         "https://wa.me/218915258948?text=" +
@@ -1388,6 +1407,18 @@ document.addEventListener("DOMContentLoaded", function () {
     renderProducts();
     updateCartSummary();
     displayCart();
+
+    // تحديث ملخص الطلب والعربون في صفحة إكمال الطلب
+    if (document.getElementById("checkout-summary")) {
+        const cart = getCart();
+
+        const total = cart.reduce(
+            (sum, item) => sum + item.price * item.quantity,
+            0
+        );
+
+        updateCartTotals(total);
+    }
 });
 
 // تبديل صور العروض تلقائياً
