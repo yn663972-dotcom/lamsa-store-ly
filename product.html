@@ -163,42 +163,15 @@ let selectedPrice = 0;
 // ==================================
 
 function updateDetailPrice() {
+    const priceElement = document.getElementById("detail-price");
 
-    const priceElement =
-        document.getElementById("detail-price");
+    if (!selectedPrice || !priceElement) return;
 
-    if (!selectedPrice) return;
-
-    if (isLamsaOfferActive()) {
-
-        const newPrice = getFinalPrice(selectedPrice);
-
-        priceElement.innerHTML = `
-            <div class="offer-prices">
-
-                <span class="old-price">
-                    ${selectedPrice} د.ل
-                </span>
-
-                <span class="new-price">
-                    ${newPrice} د.ل
-                </span>
-
-                <span class="discount">
-                    خصم ${PRODUCT_DISCOUNT}%
-                </span>
-
-            </div>
-        `;
-
-    } else {
-
-        priceElement.innerHTML = `
-            <span class="new-price">
-                ${selectedPrice} د.ل
-            </span>
-        `;
-    }
+    priceElement.innerHTML = `
+        <span class="new-price">
+            ${selectedPrice} د.ل
+        </span>
+    `;
 }
 
 // ==================================

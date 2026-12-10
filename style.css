@@ -2472,3 +2472,135 @@ body:has(.cart-page) {
 .deposit-note {
     font-weight: bold;
 }
+
+
+/* =================================
+   تصميم بطاقات منتجات لمسة ستور
+================================= */
+
+.products .product-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    background: #fffdf8;
+    border: 1px solid #dfc58c;
+    border-radius: 16px;
+
+    padding: 10px;
+    overflow: hidden;
+
+    text-align: center;
+
+    box-shadow: 0 4px 15px rgba(18, 60, 46, 0.08);
+
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+/* حركة البطاقة */
+
+.products .product-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(18, 60, 46, 0.15);
+}
+
+/* صورة المنتج */
+
+.products .product-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+/* اسم المنتج */
+
+.products .product-card h3 {
+    color: #123c2e;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    margin: 12px 0 5px;
+}
+
+/* السعر */
+
+.products .product-card p {
+    color: #a4874d;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    margin: 8px 0 12px;
+}
+
+/* زر عرض المزيد */
+
+.products .product-card a {
+    display: block;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    margin-top: auto;
+    padding: 10px 5px;
+
+    background: #123c2e;
+    color: #f5f0e6;
+
+    text-decoration: none;
+    text-align: center;
+
+    border: 1px solid #123c2e;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+/* عند الضغط أو المرور على الزر */
+
+.products .product-card a:hover {
+    background: #dfc58c;
+    color: #123c2e;
+}
+
+/* تصميم الهاتف */
+
+@media (max-width: 480px) {
+
+    .products .product-card {
+        padding: 8px;
+        border-radius: 12px;
+    }
+
+    .products .product-card img {
+        height: 140px;
+    }
+
+    .products .product-card h3 {
+        font-size: 15px;
+    }
+
+    .products .product-card p {
+        font-size: 17px;
+    }
+
+    .products .product-card a {
+        font-size: 13px;
+        padding: 9px 4px;
+    }
+}
+
+

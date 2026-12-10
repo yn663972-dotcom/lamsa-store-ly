@@ -730,7 +730,8 @@ category: "دينية"
 // ===================================
 
 // غيّر الرقم هنا لتعديل نسبة الخصم على جميع المنتجات
-const DISCOUNT_PERCENT = 20;
+const DISCOUNT_PERCENT = 
+  0;
 
 // حساب السعر بعد الخصم
 function getDiscountedPrice(price) {
@@ -763,13 +764,24 @@ function getProductCode(item) {
 // ===================================
 // 5. عرض المنتجات
 // ==================================
+ 
+// ===================================
+// 5. عرض المنتجات
+// ===================================
+
 function filterProducts(category) {
     selectedCategory = category;
     renderProducts();
 }
 
+function filterType(type) {
+    selectedType = type;
+    selectedCategory = "الكل";
+    renderProducts();
+}
 
 function renderProducts() {
+
     const container = document.getElementById("product-list");
 
     if (!container) {
@@ -780,6 +792,7 @@ function renderProducts() {
     container.innerHTML = "";
 
     const filteredProducts = products.filter(product => {
+
         const categoryMatch =
             selectedCategory === "الكل" ||
             product.category === selectedCategory;
@@ -792,13 +805,9 @@ function renderProducts() {
     });
 
     filteredProducts.forEach(product => {
-        const discountedPrice = getDiscountedPrice(product.price);
 
         container.innerHTML += `
             <div class="product-card">
-                <div class="discount-badge">
-                    خصم ${DISCOUNT_PERCENT}%
-                </div>
 
                 <img src="${product.image}"
                      alt="${product.name}"
@@ -807,17 +816,18 @@ function renderProducts() {
                 <h3>${product.name}</h3>
 
                 <p>
-                    <del>${product.price} د.ل</del>
-                    <strong>${discountedPrice} د.ل</strong>
+                    <strong>${product.price} د.ل</strong>
                 </p>
 
                 <a href="product.html?id=${product.id}">
                     عرض المزيد
                 </a>
+
             </div>
         `;
     });
 }
+
                     
       
 
@@ -834,10 +844,7 @@ function filterType(type) {
 function renderProducts() {
     const container = document.getElementById("product-list");
 
-    if (!container) {
-        console.error("لم يتم العثور على product-list");
-        return;
-    }
+    if (!container) return;
 
     container.innerHTML = "";
 
@@ -854,32 +861,31 @@ function renderProducts() {
     });
 
     filteredProducts.forEach(product => {
-        const discountedPrice = getDiscountedPrice(product.price);
-
         container.innerHTML += `
             <div class="product-card">
-                <div class="discount-badge">
-                    خصم ${DISCOUNT_PERCENT}%
-                </div>
 
-                <img src="${product.image}"
-                     alt="${product.name}"
-                     loading="lazy">
+                <img
+                    src="${product.image}"
+                    alt="${product.name}"
+                    loading="lazy"
+                >
 
                 <h3>${product.name}</h3>
 
                 <p>
-                    <del>${product.price} د.ل</del>
-                    <strong>${discountedPrice} د.ل</strong>
+                    <strong>${product.price} د.ل</strong>
                 </p>
 
                 <a href="product.html?id=${product.id}">
                     عرض المزيد
                 </a>
+
             </div>
         `;
     });
 }
+
+
 //===================================
 // 8. نظام السلة
 // ===================================
@@ -1310,9 +1316,7 @@ function checkout() {
 
         message += "\nالكمية: " + item.quantity;
 
-        message += "\nالسعر قبل الخصم: " + item.basePrice + " د.ل";
-        message += "\nالخصم: " + item.discountPercent + "%";
-        message += "\nالسعر بعد الخصم: " + item.price + " د.ل";
+        message += "\nالسعر: " + item.price + " د.ل";
 
         if (item.size) {
             message += "\nالمقاس: " + item.size;
@@ -1330,7 +1334,7 @@ function checkout() {
             Number((item.price * item.quantity).toFixed(2)) + " د.ل\n";
     });
 
-    message += "\nإجمالي المنتجات بعد الخصم: " +
+    message += "\nإجمالي المنتجات: " +
         Number(total.toFixed(2)) + " د.ل";
 
     message += "\nسعر التوصيل: " + shipping + " د.ل";
