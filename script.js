@@ -723,6 +723,15 @@ category: "دينية"
     image: "images/product75.webp",
     category: "ألعاب"
 },
+{
+    id: 82,
+    code: "B076",
+    name: "GTA 6 فوم ",
+    type: "عروض",
+    price: 65,
+    image: "images/Offers-2.webp",
+    category: "ألعاب"
+},
 ];
 
 // ===================================
@@ -861,6 +870,9 @@ function renderProducts() {
     });
 
     filteredProducts.forEach(product => {
+
+        
+
         container.innerHTML += `
             <div class="product-card">
 
@@ -872,9 +884,10 @@ function renderProducts() {
 
                 <h3>${product.name}</h3>
 
-                <p>
-                    <strong>${product.price} د.ل</strong>
-                </p>
+            
+              <div class="product-price">
+    ${product.price} د.ل
+</div>
 
                 <a href="product.html?id=${product.id}">
                     عرض المزيد

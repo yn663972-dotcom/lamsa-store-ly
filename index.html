@@ -43,7 +43,6 @@
     <nav class="main-nav">
         <a href="index.html">الرئيسية</a>
         <a href="#products">منتجاتنا</a>
-        <a href="offers.html">التخفيضات</a>
         <a href="#contact">تواصل معنا</a>
     </nav>
 
@@ -51,7 +50,7 @@
   <!-- بانر عروض جمعة البيضاء -->
   <section class="white-friday-banner">
     <div class="offers-slider">
-        <img src="images/white-friday.webp" class="active" alt="عروض جمعة البيضاء">
+        <img src="images/Offers-2.webp" class="active" alt="عروض جمعة البيضاء">
         <img src="images/Offers-2.webp" alt="عروض لمسة ستور">
     </div>
   </section>
@@ -64,6 +63,10 @@
     <h2>اختار نوع اللوحة</h2>
 
     <div class="type-buttons">
+
+      <button onclick="filterType('عروض')">
+            عروض
+      </button>
         <button onclick="filterType('frame')">
             لوحات برواز
         </button>
@@ -90,6 +93,7 @@
 
             <div class="categories-list">
 
+            
                 <button onclick="filterProducts('دينية')">
                     لوحات دينية
                 </button>
@@ -142,11 +146,7 @@
 
     </main>
 
-  <div class="offer-timer-box">
-    <h3>🔥 عرض خاص من لمسة ستور</h3>
-    <p>خصم 20% على جميع المنتجات</p>
-    <div id="offer-timer">لمد  1 ايام...</div>
-  </div>
+
 
     <!-- تواصل معنا -->
     <footer id="contact">
