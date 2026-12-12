@@ -38,15 +38,26 @@
             <button type="button" onclick="chooseSize('20×30 سم',55,this)">20×30 سم — 55 د.ل</button>
         </div>
 
-        <div id="frame-options" class="hidden">
-            <label>اختر مقاس البرواز:</label>
-            <button type="button" onclick="chooseSize('20×25 سم',85,this)">20×25 سم — 85 د.ل</button>
-            <label for="detail-color">اختر لون البرواز:</label>
-            <select id="detail-color">
-                <option value="أبيض">أبيض</option>
-                <option value="أسود">أسود</option>
-            </select>
-        </div>
+<div id="frame-options" class="hidden">
+    <label>اختر مقاس البرواز:</label>
+
+    <button type="button"
+        onclick="chooseSize('20×25 سم',85,this)">
+        20×25 سم — 85 د.ل
+    </button>
+
+    <button type="button"
+        onclick="chooseSize('30×40 سم',125,this)">
+        30×40 سم — 125 د.ل
+    </button>
+
+    <label for="detail-color">اختر لون البرواز:</label>
+
+    <select id="detail-color">
+        <option value="أبيض">أبيض</option>
+        <option value="أسود">أسود</option>
+    </select>
+</div>
 
         <h3 id="detail-price"></h3>
         <label for="detail-note">ملاحظات إضافية:</label>
@@ -65,7 +76,10 @@
         // المنتج رقم 82: بوكس هديه
         const isGiftBox = productId === 82;
         let selectedSize = "";
-        let selectedPrice = 0;
+        let selectedPrice = 65;
+
+
+        
 
         // عرض السعر الحالي فقط بدون سعر قديم أو خصم
         function updateDetailPrice() {

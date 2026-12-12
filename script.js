@@ -724,7 +724,7 @@ category: "دينية"
     category: "ألعاب"
 },
 {
-    id: 82,
+    id: 84,
     code: "B076",
     name: "GTA 6 فوم ",
     type: "عروض",
@@ -732,6 +732,7 @@ category: "دينية"
     image: "images/Offers-2.webp",
     category: "ألعاب"
 },
+
 ];
 
 // ===================================
